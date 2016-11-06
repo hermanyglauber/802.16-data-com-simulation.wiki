@@ -11,8 +11,8 @@ Evaluate a complete system in terms of bit error rate (BER) and/or frame error r
 
 #Components:
 
-1. Source: 
-2. Transmitter: 
-3. Data Communication Channel:
-4. Receiver: 
-5. Destination:  
+1. Data Source: Pseudorandom generated bits.
+2. Transmitter: Bits encoding and signal modulation.
+3. Data Communication Channel: Noise interference.
+4. Receiver: Signal demodulation and bits decoding.
+5. Destination: Knows data sent by the Transmitter and calculates the quantity of bits received with error.

@@ -17,7 +17,7 @@ Evaluate a complete system in terms of bit error rate (BER) and/or frame error r
 **4. Receiver:** Signal demodulation and bits decoding.   
 **5. Destination:** Knows data sent by the Transmitter and calculates the quantity of bits received with error.    
 
-###IEEE 802.16 first variation.
+###IEEE 802.16 first variation specification.
 
 
-#IEEE 802.16 first variation.
+###IEEE 802.16 second variation specification.
